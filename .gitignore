@@ -1,0 +1,5 @@
+artifacts/
+mlruns/
+__pycache__/
+.venv/
+*.pyc
